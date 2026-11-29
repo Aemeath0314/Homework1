@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"assemble\startup_stm32f103xb.o"
+"assemble\main.o"
+"assemble\gpio.o"
+"assemble\tim.o"
+"assemble\stm32f1xx_it.o"
+"assemble\stm32f1xx_hal_msp.o"
+"assemble\stm32f1xx_hal_gpio_ex.o"
+"assemble\stm32f1xx_hal_tim.o"
+"assemble\stm32f1xx_hal_tim_ex.o"
+"assemble\stm32f1xx_hal.o"
+"assemble\stm32f1xx_hal_rcc.o"
+"assemble\stm32f1xx_hal_rcc_ex.o"
+"assemble\stm32f1xx_hal_gpio.o"
+"assemble\stm32f1xx_hal_dma.o"
+"assemble\stm32f1xx_hal_cortex.o"
+"assemble\stm32f1xx_hal_pwr.o"
+"assemble\stm32f1xx_hal_flash.o"
+"assemble\stm32f1xx_hal_flash_ex.o"
+"assemble\stm32f1xx_hal_exti.o"
+"assemble\system_stm32f1xx.o"
+--strict --scatter "assemble\assemble.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "assemble.map" -o assemble\assemble.axf
