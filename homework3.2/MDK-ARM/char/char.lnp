@@ -1,0 +1,24 @@
+--cpu Cortex-M3
+"char\startup_stm32f103xb.o"
+"char\main.o"
+"char\gpio.o"
+"char\usart.o"
+"char\stm32f1xx_it.o"
+"char\stm32f1xx_hal_msp.o"
+"char\stm32f1xx_hal_gpio_ex.o"
+"char\stm32f1xx_hal_uart.o"
+"char\stm32f1xx_hal.o"
+"char\stm32f1xx_hal_rcc.o"
+"char\stm32f1xx_hal_rcc_ex.o"
+"char\stm32f1xx_hal_gpio.o"
+"char\stm32f1xx_hal_dma.o"
+"char\stm32f1xx_hal_cortex.o"
+"char\stm32f1xx_hal_pwr.o"
+"char\stm32f1xx_hal_flash.o"
+"char\stm32f1xx_hal_flash_ex.o"
+"char\stm32f1xx_hal_exti.o"
+"char\system_stm32f1xx.o"
+--strict --scatter "char\char.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "char.map" -o char\char.axf
